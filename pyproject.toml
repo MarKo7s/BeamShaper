@@ -1,0 +1,24 @@
+[project]
+name = "beamshaper"
+version = "1.0.0"
+description = "SLM beam shaping from a GS engine: MTM inversion and H/V attenuation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.0,<2.6",
+  "gs @ git+https://github.com/MarKo7s/GS.git@v1.3.0",
+]
+
+[project.urls]
+Repository = "https://github.com/MarKo7s/BeamShaper"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"beamshaper" = "."}
+packages = ["beamshaper"]
+
+[tool.basedpyright]
+extraPaths = [".analysis"]

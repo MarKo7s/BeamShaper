@@ -1,0 +1,9 @@
+# beamshaper — legacy pin file. Prefer:
+#   pip install -e .
+# or a tagged GitHub install (see README).
+#
+# Python >= 3.10. gs is pinned in pyproject.toml to the v1.3.0 git tag.
+# gs brings fibremodes[gpu] and cupy-cuda13x. Do not install plain `cupy` beside that wheel.
+
+numpy>=2.0,<2.6
+gs @ git+https://github.com/MarKo7s/GS.git@v1.3.0
